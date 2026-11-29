@@ -1,8 +1,22 @@
 {
-  "updatedAt": "2026-11-28T23:37:14Z",
+  "updatedAt": "2026-11-29T00:07:15Z",
   "confirmed": true,
   "status": "confirmed",
   "today": [
+    {
+      "mission": "Retrieve the Data",
+      "zone": "Plankerton",
+      "location": "Grasslands",
+      "vbucks": 50,
+      "source": "PennyDB",
+      "sources": [
+        "PennyDB",
+        "HawkBucks"
+      ],
+      "powerLevel": 28
+    }
+  ],
+  "yesterday": [
     {
       "mission": "Fight Category 4 Storm",
       "zone": "Twine Peaks",
@@ -16,20 +30,6 @@
       "powerLevel": 100
     }
   ],
-  "yesterday": [
-    {
-      "mission": "Ride the Lightning",
-      "zone": "Canny Valley",
-      "location": "Thunder Route 99",
-      "vbucks": 50,
-      "source": "PennyDB",
-      "sources": [
-        "PennyDB",
-        "HawkBucks"
-      ],
-      "powerLevel": 52
-    }
-  ],
   "sources": [
     {
       "name": "PennyDB",
@@ -38,7 +38,7 @@
       "missionCount": 1,
       "powerLevelCount": 1,
       "locationCount": 0,
-      "checkedAt": "2026-11-28T23:37:14Z",
+      "checkedAt": "2026-11-29T00:07:15Z",
       "status": "Fetched structured mission data"
     },
     {
@@ -48,10 +48,10 @@
       "missionCount": 1,
       "powerLevelCount": 1,
       "locationCount": 1,
-      "checkedAt": "2026-11-28T23:37:14Z",
+      "checkedAt": "2026-11-29T00:07:15Z",
       "status": "Parsed mission rows from embedded queryState"
     }
   ],
-  "historyDays": 33,
+  "historyDays": 34,
   "historyAvailable": true
 }
