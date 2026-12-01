@@ -1,29 +1,19 @@
 {
-  "updatedAt": "2026-12-01T00:07:14Z",
+  "updatedAt": "2026-12-01T00:37:16Z",
   "confirmed": true,
   "status": "confirmed",
   "today": [
     {
       "mission": "Repair The Shelter",
       "zone": "Canny Valley",
-      "location": "",
+      "location": "Desert",
       "vbucks": 50,
       "source": "PennyDB",
       "sources": [
-        "PennyDB"
-      ],
-      "powerLevel": 64
-    },
-    {
-      "mission": "Fight Category 2 Storm",
-      "zone": "Plankerton",
-      "location": "The City",
-      "vbucks": 50,
-      "source": "HawkBucks",
-      "sources": [
+        "PennyDB",
         "HawkBucks"
       ],
-      "powerLevel": 28
+      "powerLevel": 64
     }
   ],
   "yesterday": [
@@ -48,7 +38,7 @@
       "missionCount": 1,
       "powerLevelCount": 1,
       "locationCount": 0,
-      "checkedAt": "2026-12-01T00:07:14Z",
+      "checkedAt": "2026-12-01T00:37:16Z",
       "status": "Fetched structured mission data"
     },
     {
@@ -58,7 +48,7 @@
       "missionCount": 1,
       "powerLevelCount": 1,
       "locationCount": 1,
-      "checkedAt": "2026-12-01T00:07:14Z",
+      "checkedAt": "2026-12-01T00:37:16Z",
       "status": "Parsed mission rows from embedded queryState"
     }
   ],
