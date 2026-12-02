@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T21:07:22Z",
+  "updatedAt": "2026-12-02T21:37:15Z",
   "confirmed": false,
   "status": "partial",
   "today": [],
@@ -21,12 +21,12 @@
     {
       "name": "PennyDB",
       "url": "https://pennydb.net/api",
-      "ok": true,
+      "ok": false,
       "missionCount": 0,
       "powerLevelCount": 0,
       "locationCount": 0,
-      "checkedAt": "2026-12-02T21:07:22Z",
-      "status": "Fetched structured mission data"
+      "checkedAt": "2026-12-02T21:37:15Z",
+      "status": "Fetch failed: HTTP Error 503: Service Unavailable"
     },
     {
       "name": "HawkBucks",
@@ -35,7 +35,7 @@
       "missionCount": 0,
       "powerLevelCount": 0,
       "locationCount": 0,
-      "checkedAt": "2026-12-02T21:07:22Z",
+      "checkedAt": "2026-12-02T21:37:15Z",
       "status": "Page fetched, but no mission rows were found in queryState or visible page text"
     }
   ],
