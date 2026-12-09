@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T17:07:17Z",
+  "updatedAt": "2026-12-09T17:37:14Z",
   "days": [
     {
       "date": "2026-10-27",
@@ -1699,19 +1699,19 @@
     },
     {
       "date": "2026-12-09",
-      "checkedAt": "2026-12-09T17:07:17Z",
+      "checkedAt": "2026-12-09T17:37:14Z",
       "confirmed": false,
       "missions": [],
       "sourceSummaries": [
         {
           "name": "PennyDB",
           "url": "https://pennydb.net/api",
-          "ok": false,
+          "ok": true,
           "missionCount": 0,
           "powerLevelCount": 0,
           "locationCount": 0,
-          "checkedAt": "2026-12-09T17:07:17Z",
-          "status": "Fetch failed: HTTP Error 522: <none>"
+          "checkedAt": "2026-12-09T17:37:14Z",
+          "status": "Fetched structured mission data"
         },
         {
           "name": "HawkBucks",
@@ -1720,7 +1720,7 @@
           "missionCount": 0,
           "powerLevelCount": 0,
           "locationCount": 0,
-          "checkedAt": "2026-12-09T17:07:17Z",
+          "checkedAt": "2026-12-09T17:37:14Z",
           "status": "Page fetched, but no mission rows were found in queryState or visible page text"
         }
       ]
