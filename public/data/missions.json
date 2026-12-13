@@ -1,8 +1,20 @@
 {
-  "updatedAt": "2026-12-12T23:37:13Z",
-  "confirmed": false,
-  "status": "partial",
-  "today": [],
+  "updatedAt": "2026-12-13T00:07:14Z",
+  "confirmed": true,
+  "status": "confirmed",
+  "today": [
+    {
+      "mission": "Fight the Storm",
+      "zone": "Stonewood",
+      "location": "The Suburbs",
+      "vbucks": 50,
+      "source": "HawkBucks",
+      "sources": [
+        "HawkBucks"
+      ],
+      "powerLevel": 9
+    }
+  ],
   "yesterday": [],
   "sources": [
     {
@@ -12,20 +24,20 @@
       "missionCount": 0,
       "powerLevelCount": 0,
       "locationCount": 0,
-      "checkedAt": "2026-12-12T23:37:13Z",
+      "checkedAt": "2026-12-13T00:07:14Z",
       "status": "Fetch failed: HTTP Error 502: Bad Gateway"
     },
     {
       "name": "HawkBucks",
       "url": "https://hawkbucks.com/en",
       "ok": true,
-      "missionCount": 0,
-      "powerLevelCount": 0,
-      "locationCount": 0,
-      "checkedAt": "2026-12-12T23:37:13Z",
-      "status": "Page fetched, but no mission rows were found in queryState or visible page text"
+      "missionCount": 1,
+      "powerLevelCount": 1,
+      "locationCount": 1,
+      "checkedAt": "2026-12-13T00:07:14Z",
+      "status": "Parsed mission rows from embedded queryState"
     }
   ],
-  "historyDays": 47,
+  "historyDays": 48,
   "historyAvailable": true
 }
