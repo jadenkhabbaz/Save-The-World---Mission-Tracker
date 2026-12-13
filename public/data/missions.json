@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T16:07:14Z",
+  "updatedAt": "2026-12-13T16:37:16Z",
   "confirmed": true,
   "status": "confirmed",
   "today": [
@@ -24,7 +24,7 @@
       "missionCount": 0,
       "powerLevelCount": 0,
       "locationCount": 0,
-      "checkedAt": "2026-12-13T16:07:14Z",
+      "checkedAt": "2026-12-13T16:37:16Z",
       "status": "Fetch failed: HTTP Error 502: Bad Gateway"
     },
     {
@@ -34,7 +34,7 @@
       "missionCount": 1,
       "powerLevelCount": 1,
       "locationCount": 1,
-      "checkedAt": "2026-12-13T16:07:14Z",
+      "checkedAt": "2026-12-13T16:37:16Z",
       "status": "Parsed mission rows from embedded queryState"
     }
   ],
