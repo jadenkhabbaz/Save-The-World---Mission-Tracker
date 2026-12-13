@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T16:37:16Z",
+  "updatedAt": "2026-12-13T17:07:13Z",
   "confirmed": true,
   "status": "confirmed",
   "today": [
@@ -8,8 +8,9 @@
       "zone": "Stonewood",
       "location": "The Suburbs",
       "vbucks": 50,
-      "source": "HawkBucks",
+      "source": "PennyDB",
       "sources": [
+        "PennyDB",
         "HawkBucks"
       ],
       "powerLevel": 9
@@ -20,12 +21,12 @@
     {
       "name": "PennyDB",
       "url": "https://pennydb.net/api",
-      "ok": false,
-      "missionCount": 0,
-      "powerLevelCount": 0,
+      "ok": true,
+      "missionCount": 1,
+      "powerLevelCount": 1,
       "locationCount": 0,
-      "checkedAt": "2026-12-13T16:37:16Z",
-      "status": "Fetch failed: HTTP Error 502: Bad Gateway"
+      "checkedAt": "2026-12-13T17:07:13Z",
+      "status": "Fetched structured mission data"
     },
     {
       "name": "HawkBucks",
@@ -34,7 +35,7 @@
       "missionCount": 1,
       "powerLevelCount": 1,
       "locationCount": 1,
-      "checkedAt": "2026-12-13T16:37:16Z",
+      "checkedAt": "2026-12-13T17:07:13Z",
       "status": "Parsed mission rows from embedded queryState"
     }
   ],
