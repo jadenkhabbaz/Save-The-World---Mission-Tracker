@@ -1,22 +1,9 @@
 {
-  "updatedAt": "2026-12-17T23:37:34Z",
+  "updatedAt": "2026-12-18T00:07:14Z",
   "confirmed": false,
   "status": "partial",
   "today": [],
-  "yesterday": [
-    {
-      "mission": "Evacuate the Shelter",
-      "zone": "Canny Valley",
-      "location": "Lakeside",
-      "vbucks": 50,
-      "source": "PennyDB",
-      "sources": [
-        "PennyDB",
-        "HawkBucks"
-      ],
-      "powerLevel": 52
-    }
-  ],
+  "yesterday": [],
   "sources": [
     {
       "name": "PennyDB",
@@ -25,7 +12,7 @@
       "missionCount": 0,
       "powerLevelCount": 0,
       "locationCount": 0,
-      "checkedAt": "2026-12-17T23:37:34Z",
+      "checkedAt": "2026-12-18T00:07:14Z",
       "status": "Fetched structured mission data"
     },
     {
@@ -35,10 +22,10 @@
       "missionCount": 0,
       "powerLevelCount": 0,
       "locationCount": 0,
-      "checkedAt": "2026-12-17T23:37:34Z",
+      "checkedAt": "2026-12-18T00:07:14Z",
       "status": "Page fetched, but no mission rows were found in queryState or visible page text"
     }
   ],
-  "historyDays": 52,
+  "historyDays": 53,
   "historyAvailable": true
 }
