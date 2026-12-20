@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T23:37:20Z",
+  "updatedAt": "2026-12-20T00:07:19Z",
   "confirmed": false,
   "status": "partial",
   "today": [],
@@ -12,7 +12,7 @@
       "missionCount": 0,
       "powerLevelCount": 0,
       "locationCount": 0,
-      "checkedAt": "2026-12-19T23:37:20Z",
+      "checkedAt": "2026-12-20T00:07:19Z",
       "status": "Fetch failed: HTTP Error 401: Unauthorized"
     },
     {
@@ -22,10 +22,10 @@
       "missionCount": 0,
       "powerLevelCount": 0,
       "locationCount": 0,
-      "checkedAt": "2026-12-19T23:37:20Z",
+      "checkedAt": "2026-12-20T00:07:19Z",
       "status": "Page fetched, but no mission rows were found in queryState or visible page text"
     }
   ],
-  "historyDays": 54,
+  "historyDays": 55,
   "historyAvailable": true
 }
