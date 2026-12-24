@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T06:52:18Z",
+  "updatedAt": "2026-12-24T07:07:21Z",
   "days": [
     {
       "date": "2026-10-27",
@@ -2145,7 +2145,7 @@
     },
     {
       "date": "2026-12-24",
-      "checkedAt": "2026-12-24T06:52:18Z",
+      "checkedAt": "2026-12-24T07:07:21Z",
       "confirmed": true,
       "missions": [
         {
@@ -2168,7 +2168,7 @@
           "missionCount": 0,
           "powerLevelCount": 0,
           "locationCount": 0,
-          "checkedAt": "2026-12-24T06:52:18Z",
+          "checkedAt": "2026-12-24T07:07:21Z",
           "status": "Fetch failed: HTTP Error 401: Unauthorized"
         },
         {
@@ -2178,7 +2178,7 @@
           "missionCount": 1,
           "powerLevelCount": 1,
           "locationCount": 1,
-          "checkedAt": "2026-12-24T06:52:18Z",
+          "checkedAt": "2026-12-24T07:07:21Z",
           "status": "Parsed mission rows from embedded queryState"
         }
       ]
