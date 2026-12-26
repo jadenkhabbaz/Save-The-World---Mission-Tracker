@@ -1,32 +1,19 @@
 {
-  "updatedAt": "2026-12-25T23:53:11Z",
+  "updatedAt": "2026-12-26T00:07:18Z",
   "confirmed": false,
   "status": "partial",
   "today": [],
-  "yesterday": [
-    {
-      "mission": "Ride the Lightning",
-      "zone": "Twine Peaks",
-      "location": "Thunder Route 99",
-      "vbucks": 50,
-      "source": "PennyDB",
-      "sources": [
-        "PennyDB",
-        "HawkBucks"
-      ],
-      "powerLevel": 108
-    }
-  ],
+  "yesterday": [],
   "sources": [
     {
       "name": "PennyDB",
       "url": "https://pennydb.net/api",
-      "ok": true,
+      "ok": false,
       "missionCount": 0,
       "powerLevelCount": 0,
       "locationCount": 0,
-      "checkedAt": "2026-12-25T23:53:11Z",
-      "status": "Fetched structured mission data"
+      "checkedAt": "2026-12-26T00:07:18Z",
+      "status": "Fetch failed: HTTP Error 503: Service Unavailable"
     },
     {
       "name": "HawkBucks",
@@ -35,10 +22,10 @@
       "missionCount": 0,
       "powerLevelCount": 0,
       "locationCount": 0,
-      "checkedAt": "2026-12-25T23:53:11Z",
+      "checkedAt": "2026-12-26T00:07:18Z",
       "status": "Page fetched, but no mission rows were found in queryState or visible page text"
     }
   ],
-  "historyDays": 60,
+  "historyDays": 61,
   "historyAvailable": true
 }
