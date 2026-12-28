@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T23:37:16Z",
+  "updatedAt": "2026-12-28T00:07:16Z",
   "confirmed": false,
   "status": "partial",
   "today": [],
@@ -8,12 +8,12 @@
     {
       "name": "PennyDB",
       "url": "https://pennydb.net/api",
-      "ok": false,
+      "ok": true,
       "missionCount": 0,
       "powerLevelCount": 0,
       "locationCount": 0,
-      "checkedAt": "2026-12-27T23:37:16Z",
-      "status": "Fetch failed: Expecting ',' delimiter: line 1 column 319485 (char 319484)"
+      "checkedAt": "2026-12-28T00:07:16Z",
+      "status": "Fetched structured mission data"
     },
     {
       "name": "HawkBucks",
@@ -22,10 +22,10 @@
       "missionCount": 0,
       "powerLevelCount": 0,
       "locationCount": 0,
-      "checkedAt": "2026-12-27T23:37:16Z",
+      "checkedAt": "2026-12-28T00:07:16Z",
       "status": "Page fetched, but no mission rows were found in queryState or visible page text"
     }
   ],
-  "historyDays": 62,
+  "historyDays": 63,
   "historyAvailable": true
 }
