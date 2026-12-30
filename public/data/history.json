@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T00:37:50Z",
+  "updatedAt": "2026-12-30T01:07:24Z",
   "days": [
     {
       "date": "2026-10-27",
@@ -2326,7 +2326,7 @@
     },
     {
       "date": "2026-12-30",
-      "checkedAt": "2026-12-30T00:37:50Z",
+      "checkedAt": "2026-12-30T01:07:24Z",
       "confirmed": false,
       "missions": [],
       "sourceSummaries": [
@@ -2337,7 +2337,7 @@
           "missionCount": 0,
           "powerLevelCount": 0,
           "locationCount": 0,
-          "checkedAt": "2026-12-30T00:37:50Z",
+          "checkedAt": "2026-12-30T01:07:24Z",
           "status": "Fetched structured mission data"
         },
         {
@@ -2347,7 +2347,7 @@
           "missionCount": 0,
           "powerLevelCount": 0,
           "locationCount": 0,
-          "checkedAt": "2026-12-30T00:37:50Z",
+          "checkedAt": "2026-12-30T01:07:24Z",
           "status": "Page fetched, but no mission rows were found in queryState or visible page text"
         }
       ]
