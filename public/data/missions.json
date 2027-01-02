@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T23:37:13Z",
+  "updatedAt": "2027-01-02T00:07:31Z",
   "confirmed": false,
   "status": "partial",
   "today": [],
@@ -12,7 +12,7 @@
       "missionCount": 0,
       "powerLevelCount": 0,
       "locationCount": 0,
-      "checkedAt": "2027-01-01T23:37:13Z",
+      "checkedAt": "2027-01-02T00:07:31Z",
       "status": "Fetched structured mission data"
     },
     {
@@ -22,10 +22,10 @@
       "missionCount": 0,
       "powerLevelCount": 0,
       "locationCount": 0,
-      "checkedAt": "2027-01-01T23:37:13Z",
+      "checkedAt": "2027-01-02T00:07:31Z",
       "status": "Page fetched, but no mission rows were found in queryState or visible page text"
     }
   ],
-  "historyDays": 67,
+  "historyDays": 68,
   "historyAvailable": true
 }
